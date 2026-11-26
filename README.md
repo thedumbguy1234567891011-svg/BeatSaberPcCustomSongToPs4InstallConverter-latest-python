@@ -1,4 +1,4 @@
-Original Repo:
+Original Repo: https://github.com/free5ty1e/BeatSaberPcCustomSongToPs4InstallConverter
 # Beat Saber Deluxe 🎵⚡
 
 **Custom song replacement for PlayStation 4 Beat Saber (CUSA12878, version 2.04)**
